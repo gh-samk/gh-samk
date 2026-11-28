@@ -8,6 +8,7 @@ statt sie damit allein zu lassen. Mein Maßstab: einfach, verständlich, gut gef
 - **[termind](https://github.com/gh-samk/termind)**: schlanke, selbst hostbare Terminbuchung als Calendly-Alternative, mit KI-Schnittstelle (MCP). Eine SQLite-Datei, rund 45 MB RAM.
 - **[saas-instant](https://github.com/gh-samk/saas-instant)**: Self-hosted-Verwaltung für SaaS mit einer Instanz pro Kunde: Kunden, Instanzen, Rechnungen inkl. E-Rechnung.
 - **[froxlor-project-view](https://github.com/gh-samk/froxlor-project-view)**: projektzentrierte Admin-Ansicht für Froxlor 2.x. Pro Domain eine Seite für Mail, Datenbanken, FTP und WordPress-Wartung.
+- **[hysocial](https://github.com/gh-samk/hysocial)**: selbst gehostete Feed-App für Bilder, Reels, Videos, Podcasts und kurze Tweets, ohne Algorithmen, Follower, Likes und Kommentare. Eine Instanz gehört einer Person, mit RSS, Export und KI-Zugang (MCP).
 - **[soziolog-app](https://github.com/gh-samk/soziolog-app)**: Entscheidungs-Logbuch für soziokratisch organisierte Organisationen und Unternehmen.
 
 ## Software, die ich mag und unterstütze
